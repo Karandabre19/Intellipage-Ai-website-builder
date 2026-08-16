@@ -39,7 +39,9 @@ export default function RootLayout({
           >
             <TooltipProvider>
               <main>
-                <Header />
+                <header className="fixed inset-x-0 top-0 left-0 z-50 w-full h-16 border-b border-white/10  backdrop-blur-md  ">
+                  <Header />
+                </header>
                 {children}
               </main>
             </TooltipProvider>
